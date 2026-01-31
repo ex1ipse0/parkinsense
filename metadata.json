@@ -1,0 +1,7 @@
+{
+  "name": "ParkinSense",
+  "description": "A tremor-proof health monitoring companion for seniors with Parkinson's, featuring voice and motor check-ups.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
